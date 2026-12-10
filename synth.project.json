@@ -1,0 +1,14 @@
+{
+  "schema": "synth.project/v2",
+  "name": "unsw-sydney-scientia-pavilion",
+  "domain": "made_world",
+  "fiction": false,
+  "entity_iri": "https://qualia.poiesis.org/entities/unsw-sydney-scientia-pavilion",
+  "entry_source": "source/unsw-sydney-scientia-pavilion.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0",
+  "geospatial_source_license": "ODbL-1.0 (OpenStreetMap contributors)",
+  "quality_profile": "production16",
+  "work_packet": "TW-08"
+}
