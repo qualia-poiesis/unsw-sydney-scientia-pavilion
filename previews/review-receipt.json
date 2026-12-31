@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 373440,
-    "path": "\\\\?\\C:\\github\\poiesis\\unsw-sydney-scientia-pavilion\\dist\\unsw-sydney-scientia-pavilion.10d",
+    "path": "\\/?/<workspace>/poiesis/unsw-sydney-scientia-pavilion/dist/unsw-sydney-scientia-pavilion.10d",
     "sha256": "c515901394417ba64436c0aa62b5e7db9f9f2645f2ffd9f46f6f8f38c1f41c84"
   },
   "textures": {
