@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1052480,
-    "path": "\\\\?\\C:\\github\\poiesis\\unsw-sydney-scientia-pavilion\\dist\\unsw-sydney-scientia-pavilion.10d",
+    "path": "unsw-sydney-scientia-pavilion/dist/unsw-sydney-scientia-pavilion.10d",
     "sha256": "1b6c90ee1492ab87051c98b66be8fcb08cde39fa3fe506622932ad0b1f6f061b"
   },
   "textures": {
     "asset_key": "outputs/unsw-sydney-scientia-pavilion.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\unsw-sydney-scientia-pavilion\\dist\\unsw-sydney-scientia-pavilion.hmc",
+    "hmc_path": "unsw-sydney-scientia-pavilion/dist/unsw-sydney-scientia-pavilion.hmc",
     "hmc_sha256": "0f8aafda215b99a6a261ca30004ab893dd70d22b9d5fc6d304e815c9bfb91fcc",
     "requested": 0,
     "resident": 0
