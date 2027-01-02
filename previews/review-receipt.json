@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      40.279998779296875,
-      183.75
+      187.40870666503906,
+      40.81587600708008,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.20887500047683716,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 735.5748291015625,
+    "camera_distance": 750.21484375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      20.139999389648438,
+      20.30350112915039,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 735.5748291015625,
+    "requested_camera_distance": 750.21484375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 22288,
-    "vertex_count": 11372,
+    "triangle_count": 73536,
+    "vertex_count": 36996,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 373440,
-    "path": "\\/?/<workspace>/poiesis/unsw-sydney-scientia-pavilion/dist/unsw-sydney-scientia-pavilion.10d",
-    "sha256": "c515901394417ba64436c0aa62b5e7db9f9f2645f2ffd9f46f6f8f38c1f41c84"
+    "bytes": 1052480,
+    "path": "\\\\?\\C:\\github\\poiesis\\unsw-sydney-scientia-pavilion\\dist\\unsw-sydney-scientia-pavilion.10d",
+    "sha256": "1b6c90ee1492ab87051c98b66be8fcb08cde39fa3fe506622932ad0b1f6f061b"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/unsw-sydney-scientia-pavilion.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\unsw-sydney-scientia-pavilion\\dist\\unsw-sydney-scientia-pavilion.hmc",
+    "hmc_sha256": "0f8aafda215b99a6a261ca30004ab893dd70d22b9d5fc6d304e815c9bfb91fcc",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 276524,
-      "camera_distance_applied": 735.5748291015625,
-      "camera_distance_requested": 735.5748291015625,
+      "bytes": 688169,
+      "camera_distance_applied": 750.21484375,
+      "camera_distance_requested": 750.21484375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        20.30350112915039,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "1a57290f39c636a2452eea6cf73c836011e82ed2813c27a770ddfcd40fe395a6",
-      "width": 2048
+      "height": 768,
+      "sha256": "84f315aae4f983f9ef51f57c0ac3bbace0ec2fa03d7924518d71596cdcc0b947",
+      "width": 768
     },
     {
-      "bytes": 171494,
-      "camera_distance_applied": 735.5748291015625,
-      "camera_distance_requested": 735.5748291015625,
+      "bytes": 676848,
+      "camera_distance_applied": 750.21484375,
+      "camera_distance_requested": 750.21484375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        20.30350112915039,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "a45ec32369c7b106a1ed86ecc8bcc91c1bb4dcdc084034503e91b53317a63e59",
-      "width": 2048
+      "height": 768,
+      "sha256": "2c86873b11cf120442702550b51216e6407de7d875801edf634fc9311e44a828",
+      "width": 768
     },
     {
-      "bytes": 189478,
-      "camera_distance_applied": 735.5748291015625,
-      "camera_distance_requested": 735.5748291015625,
+      "bytes": 676963,
+      "camera_distance_applied": 750.21484375,
+      "camera_distance_requested": 750.21484375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        20.30350112915039,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "1df8f0fcbee2f371635b86a6114228416d4067401cc014f4dca13426a0be8337",
-      "width": 2048
+      "height": 768,
+      "sha256": "99599218468f1a600cb9ea320378839a88e3bcd981f8a9dfb3a58d0b99cbb80d",
+      "width": 768
     }
   ]
 }
